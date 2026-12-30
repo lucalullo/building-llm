@@ -122,6 +122,8 @@ building-llm/
 
 ## Limitations
 
+- In V05 through V10, the random split follows the creation of overlapping windows. Training and validation windows can share text, so validation loss does not measure performance on a separate corpus.
+- In V14 and V15, some response windows can omit the question. The reported metrics score the response tokens included in each window.
 - Toy character data and selected public-data subsets limit generalization and training scale.
 - The character and subword objectives, and the base and response-masked objectives, are not directly comparable.
 - The final saved run does not isolate the effect of adding attention heads from other training differences.
@@ -135,6 +137,10 @@ The educational roadmap concludes at V15 with the multi-head causal Transformer 
 
 - [Building LLM Technologies](https://github.com/lucalullo/building-llm-technologies)
 - [Neuralese Textual vs. Latent Reasoning](https://github.com/lucalullo/neuralese-textual-vs-latent-reasoning)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Third-party datasets, models and dependencies remain subject to their own terms.
 
 ## Author
 
